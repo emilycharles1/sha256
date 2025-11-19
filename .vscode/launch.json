@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/emilycharles/sha256",
+      "program": "/Users/emilycharles/sha256/build/Debug/outDebug"
+    }
+  ]
+}
